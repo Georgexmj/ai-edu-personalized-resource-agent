@@ -1,0 +1,12 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+langgraph==0.2.0
+langchain==0.2.0
+langchain-community==0.2.0
+spark-ai-python==0.4.5
+chromadb==0.5.0
+python-multipart==0.0.9
+markdown2==2.4.13
+python-dotenv==1.0.1
+pydantic==2.6.4
+requests==2.31.0

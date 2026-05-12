@@ -1,0 +1,16 @@
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.env
+**/.git
+**/.gitignore
+**/node_modules
+**/dist
+**/venv
+**/.vscode
+**/logs
+**/temp
+**/embedding_cache
+**/*.tar
+**/*.zip
