@@ -29,6 +29,16 @@ services:
       - backend
     networks:
       - app-network
+ # 新增 Spring Agent 服务
+  spring-agent:
+    build: ./agents          # 指向 agents 目录（包含 Dockerfile）
+    restart: unless-stopped
+    ports:
+      - "40002:8080"         # 主机 40002 映射到容器 8080
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker   # 可选，根据你的需要设置 Spring profile
+    networks:
+      - app-network
 
 # 持久化卷
 volumes:
