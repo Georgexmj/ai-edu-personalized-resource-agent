@@ -4,3 +4,10 @@ agent:
       name: "deepseek-v4-pro"
       url: "https://api.deepseek.com/v1/chat/completions"
       token: "sk-db297877e49f49e18f08690f3d7b4707"
+  decider:
+    token: "pat_dVDnWwsvn778Loq6CZzQzNXoLGyjJqxNu1QIQAQD30s5cq8ldtc9N68aS52qOQoX"
+    url: "https://api.coze.cn/v1/workflow/run"
+    superDecider:
+      workflow_id: "7640021092975476742"
+    textDecider:
+      workflow_id: "7639769178685095936"

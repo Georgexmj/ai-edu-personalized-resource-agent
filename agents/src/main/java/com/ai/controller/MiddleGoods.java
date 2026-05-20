@@ -28,4 +28,14 @@ public class MiddleGoods {
             return CustomerResponse.fail(e.getMessage());
         }
     }
+    @PostMapping("/request/code")
+    public CustomerResponse getMiddleTasksCode(@RequestBody OriginTasks originTasks){
+        try {
+            return CustomerResponse.success(getMiddles.getTasksCode(originTasks.getText()));
+
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+            return CustomerResponse.fail(e.getMessage());
+        }
+    }
 }
