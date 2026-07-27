@@ -1,0 +1,70 @@
+# ===== .NET Build =====
+obj/
+bin/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+*.DotSettings.user
+appsettings.*.json
+!appsettings.Example.json
+
+# ===== Visual Studio =====
+.vs/
+*.njsproj
+*.sln
+
+# ===== IDE =====
+.trae/
+.idea/
+.vscode/
+!.vscode/extensions.json
+
+# ===== Large Model Files =====
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# ===== RAG Database =====
+rag_A3.db
+*.db-shm
+*.db-wal
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ===== Runtime Generated =====
+media/videos/
+memory/session/
+memory/summary/
+resources/exam/
+resources/mermaidGraph/
+resources/mermaidSource/
+resources/pythonSource/
+resources/studentImage/
+resources/video/
+resources/bge-large-zh-v1.5/
+
+# ===== Conda =====
+.conda/
+*.conda
+
+# ===== Node (frontend has its own, but keep root safe) =====
+node_modules/
+dist/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+*.tmp
+
+# ===== Env / Secrets =====
+.env
+.env.local
+.env.*.local
