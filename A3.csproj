@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>29993091-6447-4cf4-bf3a-d4641b0a947e</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ElBruno.LocalEmbeddings" Version="1.5.0" />
+    <PackageReference Include="Microsoft.Agents.AI" Version="1.13.0" />
+    <PackageReference Include="Microsoft.Extensions.AI" Version="10.7.0" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.7.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="6.0.1" />
+    <PackageReference Include="Microsoft.Extensions.VectorData.Abstractions" Version="10.1.0" />
+    <PackageReference Include="Microsoft.SemanticKernel.Connectors.SqliteVec" Version="1.74.0-preview" />
+    <PackageReference Include="MySql.Data" Version="9.7.0" />
+    <PackageReference Include="System.Management.Automation" Version="7.6.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="memory\session\" />
+    <Folder Include="memory\summary\" />
+    <Folder Include="resources\mermaidSource\" />
+    <Folder Include="resources\video\" />
+    <Folder Include="resources\pythonSource\" />
+    <Folder Include="resources\studentImage\" />
+    <Folder Include="resources\mermaidGraph\" />
+    <Folder Include="resources\exam\" />
+  </ItemGroup>
+
+</Project>

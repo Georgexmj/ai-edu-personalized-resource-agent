@@ -1,0 +1,60 @@
+# ===== .NET Build =====
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vs/
+*.DotSettings.user
+
+# ===== 大文件 =====
+*.onnx
+*.mp4
+
+# ===== Manim 临时渲染输出 =====
+media/
+
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 用户会话 & 历史记录（学号隔离） =====
+memory/session/*
+!memory/session/.gitkeep
+memory/summary/*
+!memory/summary/.gitkeep
+
+# ===== 运行时生成的资源（保留 .gitkeep 以维持目录结构） =====
+resources/video/*
+!resources/video/.gitkeep
+resources/mermaidGraph/*
+!resources/mermaidGraph/.gitkeep
+resources/mermaidSource/*
+!resources/mermaidSource/.gitkeep
+resources/pythonSource/*
+!resources/pythonSource/.gitkeep
+resources/exam/*
+!resources/exam/.gitkeep
+resources/studentImage/*
+!resources/studentImage/.gitkeep
+
+# ===== BGE 模型（需用户自行从 HuggingFace 下载） =====
+resources/bge-large-zh-v1.5/
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== 本地数据库 =====
+*.db
+*.db-shm
+*.db-wal
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== 环境/配置（密钥用 UserSecrets，不要提交） =====
+*.env
+appsettings.*.json
